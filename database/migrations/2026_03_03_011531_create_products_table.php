@@ -6,26 +6,22 @@ use Illuminate\Support\Facades\Schema;
 
 return new class extends Migration
 {
-    /**
-     * Run the migrations.
-     */
     public function up(): void
     {
-        Schema::create('students', function (Blueprint $table) {
+        Schema::create('products', function (Blueprint $table) {
             $table->id();
-            $table->string('student_id')->unique();
+            $table->string('product_id')->unique(); // Ito ang P0323 mo
             $table->string('name');
-            $table->enum('course', ['BSIS', 'BAB', 'BSAIS', 'BSSW', 'BSA']);
-            $table->year('year');
+            $table->text('description')->nullable();
+            $table->string('category');
+            $table->decimal('price', 10, 2);
+            $table->integer('stock');
             $table->timestamps();
         });
     }
 
-    /**
-     * Reverse the migrations.
-     */
     public function down(): void
     {
-        Schema::dropIfExists('students');
+        Schema::dropIfExists('products');
     }
 };

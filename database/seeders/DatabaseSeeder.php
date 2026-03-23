@@ -3,7 +3,7 @@
 namespace Database\Seeders;
 
 use App\Models\User;
-use App\Models\Student;
+use App\Models\Product;
 use Illuminate\Database\Console\Seeds\WithoutModelEvents;
 use Illuminate\Database\Seeder;
 
@@ -18,11 +18,20 @@ class DatabaseSeeder extends Seeder
     {
         // User::factory(10)->create();
 
-        Student::factory(200)->create();
+        Product::factory(100)->create();
 
         User::factory()->create([
             'name' => 'Test User',
             'email' => 'test@example.com',
+        ]);
+
+        Product::create([
+            'product_id' => 'P0323',
+            'name' => 'Sample Laptop',
+            'description' => 'High performance laptop',
+            'category' => 'Electronics',
+            'price' => 45000.00,
+            'stock' => 10
         ]);
     }
 }
