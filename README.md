@@ -50,13 +50,16 @@ The `products` table contains the following fields:
 ## Screenshots
 
 ### 1. Products List
-![Index Page]
+![Products List](img/listD.png)
+![Products List](img/listC.png)
+
+> Displays paginated list of products with actions.
 
 ### 2. Add New Product
-![Create Page]
+![Create Page](img/create.png)
 
 ### 3. Product Details (Show)
-![Show Page]
+![Show Page](img/details.png)
 
 ### 4. Edit Product
-![Edit Page]
+![Edit Page](img/edit.png)
